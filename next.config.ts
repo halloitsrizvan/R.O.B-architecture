@@ -2,6 +2,7 @@ import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
   images: {
+    minimumCacheTTL: 604800,
     localPatterns: [
       { pathname: '/assets/**', search: '' },
       { pathname: '/_next/static/media/**', search: '' },
@@ -17,6 +18,24 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/assets/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, stale-while-revalidate=604800',
+          },
+        ],
+      },
+      ...['/logo.png', '/logo-white.png', '/favicon.png'].map((source) => ({
+        source,
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, stale-while-revalidate=604800',
+          },
+        ],
+      })),
       {
         source: '/:path*',
         headers: [

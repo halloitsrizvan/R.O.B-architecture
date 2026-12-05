@@ -20,7 +20,9 @@ export async function GET(_request: Request, { params }: { params: Promise<{ key
       headers: {
         'Content-Type': imageFile.contentType,
         'X-Content-Type-Options': 'nosniff',
-        'Cache-Control': image.published ? 'public, max-age=60, s-maxage=300' : 'private, no-store',
+        'Cache-Control': image.published
+          ? 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=86400'
+          : 'private, no-store',
       },
     });
   } catch {
