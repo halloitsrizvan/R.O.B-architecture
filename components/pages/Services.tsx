@@ -9,7 +9,7 @@ export default function Services() {
         <h1 className="reveal">
           {'One vision.'}
           <br />
-          <em>{'Every dimension.'}</em>
+          {'Every dimension.'}
         </h1>
         <p className="reveal">
           {

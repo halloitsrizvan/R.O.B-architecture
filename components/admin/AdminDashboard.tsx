@@ -281,7 +281,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                 <div>
                   <span className="admin-overline">The studio, at a glance</span>
                   <h1>
-                    Room for <em>what’s next.</em>
+                    Room for what’s next.
                   </h1>
                   <p>Keep your projects considered and your conversations moving.</p>
                 </div>
@@ -347,7 +347,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                     <h2>
                       Your portfolio.
                       <br />
-                      <em>Your perspective.</em>
+                      Your perspective.
                     </h2>
                     <button onClick={() => navigate('projects')}>
                       Curate your projects <ArrowUpRight size={16} />
@@ -392,7 +392,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                     <p>
                       Make room for your next
                       <br />
-                      <em>great idea.</em>
+                      great idea.
                     </p>
                     <button
                       className="admin-icon-button"
@@ -429,7 +429,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                 <div>
                   <span className="admin-overline">The portfolio</span>
                   <h1>
-                    Your <em>selected work.</em>
+                    Your selected work.
                   </h1>
                   <p>Manage the spaces, stories, and images that represent your studio.</p>
                 </div>
@@ -483,7 +483,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                   <h1>
                     Good things start
                     <br />
-                    <em>with a hello.</em>
+                    with a hello.
                   </h1>
                   <p>Review project inquiries and keep the conversation moving.</p>
                 </div>
@@ -566,7 +566,7 @@ export default function AdminDashboard({ data, view }: { data: AdminData; view: 
                 <div>
                   <span className="admin-overline">Workspace settings</span>
                   <h1>
-                    A considered <em>foundation.</em>
+                    A considered foundation.
                   </h1>
                   <p>Your studio’s connection, access, and publishing settings.</p>
                 </div>

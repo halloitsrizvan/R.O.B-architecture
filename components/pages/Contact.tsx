@@ -8,7 +8,7 @@ export default function Contact() {
           {'Good spaces start'}
           <br />
           {'with '}
-          <em>{'a conversation.'}</em>
+          {'a conversation.'}
         </h1>
       </section>
       <section className="contact-grid section-pad">

@@ -11,7 +11,7 @@ export default function Inquiry() {
         {'Let’s make room'}
         <br />
         {'for '}
-        <em>{'something meaningful.'}</em>
+        {'something meaningful.'}
         <span className="inquiry-arrow">{'↗'}</span>
       </a>
       <a

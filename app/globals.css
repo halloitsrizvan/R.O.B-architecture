@@ -272,13 +272,13 @@ p {
 }
 .studio-intro {
   display: grid;
-  grid-template-columns: 1fr 3fr;
+  grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
   gap: 30px;
-  padding-top: 120px;
-  padding-bottom: 120px;
+  padding-top: 90px;
+  padding-bottom: 90px;
 }
-.studio-intro > .eyebrow {
-  padding-top: 10px;
+.studio-statement > .eyebrow {
+  margin-bottom: 28px;
 }
 .studio-statement h2 {
   font-size: clamp(32px, 3.6vw, 58px);
@@ -287,15 +287,46 @@ p {
   line-height: 1.2;
   margin-bottom: 40px;
 }
+.studio-statement h2 > span {
+  display: block;
+}
+@media (min-width: 801px) {
+  .studio-statement h2 > span {
+    white-space: nowrap;
+  }
+}
 .studio-bottom {
-  display: flex;
-  gap: 12%;
-  align-items: flex-end;
+  display: block;
 }
 .studio-bottom p {
   max-width: 460px;
   font-size: 13px;
   margin: 0;
+}
+.studio-bottom .text-link {
+  margin-top: 24px;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.studio-bottom .text-link:hover,
+.studio-bottom .text-link:focus-visible {
+  color: var(--muted);
+  border-color: var(--muted);
+  transform: translateX(5px);
+}
+.studio-image {
+  align-self: center;
+  height: 460px;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.studio-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .text-link {
   display: inline-block;
@@ -462,12 +493,18 @@ footer {
 }
 .footer-top {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1.2fr;
+  grid-template-columns: 1.5fr 1fr 1.2fr 0.8fr;
   gap: 35px;
   padding-bottom: 70px;
 }
 .footer-name {
-  font: 60px/1 var(--serif);
+  display: block;
+  width: fit-content;
+}
+.footer-name img {
+  display: block;
+  width: 150px;
+  height: auto;
 }
 .footer-name span {
   display: block;
@@ -485,6 +522,28 @@ footer {
 .footer-top a:not(.footer-name) {
   font-size: 12px;
   color: #e8e8dd;
+}
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+.footer-contact-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+.footer-socials a {
+  transition:
+    color 0.25s ease,
+    transform 0.3s ease;
+}
+.footer-socials a:hover,
+.footer-socials a:focus-visible {
+  color: #fff;
+  transform: translateX(3px);
 }
 .footer-bottom {
   border-top: 1px solid #ffffff25;
@@ -554,6 +613,23 @@ footer {
   min-width: 0;
   align-self: start;
 }
+.philosophy-architecture {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin-top: 28px;
+  aspect-ratio: 9 / 10;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(1);
+  transition: filter 0.75s ease;
+}
+.philosophy-architecture:hover {
+  filter: grayscale(0);
+}
+.philosophy-copy {
+  padding-top: 52px;
+}
 .philosophy-portrait {
   position: relative;
   width: 100%;
@@ -584,6 +660,164 @@ footer {
   letter-spacing: -0.04em;
 }
 .editorial p {
+  max-width: 640px;
+}
+.founder-summary span {
+  display: block;
+}
+.about-vision {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 50px;
+  background: #eaeae4;
+}
+.vision-marker {
+  min-width: 0;
+  padding-top: 9px;
+}
+.vision-eye {
+  width: min(100%, 330px);
+  margin-top: 44px;
+  color: #273229;
+}
+.vision-eye svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.vision-eye-glow {
+  opacity: 0.08;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vision-glow 4s ease-in-out infinite;
+}
+.vision-eye-core {
+  transform-origin: 160px 90px;
+  animation: vision-blink 7s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.vision-eye-outline {
+  stroke-dasharray: 700;
+  stroke-dashoffset: 700;
+  animation: vision-outline 5s var(--header-ease) infinite;
+}
+.vision-iris {
+  transform-origin: 160px 90px;
+  animation: vision-breathe 5s ease-in-out infinite;
+}
+.vision-iris-orbit {
+  transform-origin: 160px 90px;
+  animation: vision-orbit 12s linear infinite;
+}
+.vision-pupil {
+  animation: vision-look 8s ease-in-out infinite;
+}
+.vision-eye-scan {
+  transform: translateX(-80px) skewX(-12deg);
+  animation: vision-scan 5.5s var(--header-ease) infinite;
+}
+@keyframes vision-outline {
+  0% {
+    stroke-dashoffset: 700;
+    opacity: 0.25;
+  }
+  22%,
+  82% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -700;
+    opacity: 0.25;
+  }
+}
+@keyframes vision-blink {
+  0%,
+  44%,
+  48%,
+  100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.04);
+  }
+}
+@keyframes vision-breathe {
+  0%,
+  100% {
+    transform: scale(0.96);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+@keyframes vision-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes vision-look {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  30% {
+    transform: translate(7px, -2px);
+  }
+  65% {
+    transform: translate(-6px, 3px);
+  }
+}
+@keyframes vision-scan {
+  0%,
+  20% {
+    transform: translateX(-90px) skewX(-12deg);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  65%,
+  100% {
+    transform: translateX(240px) skewX(-12deg);
+    opacity: 0;
+  }
+}
+@keyframes vision-glow {
+  0%,
+  100% {
+    opacity: 0.05;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.16;
+    transform: scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vision-eye-glow,
+  .vision-eye-core,
+  .vision-eye-outline,
+  .vision-iris,
+  .vision-iris-orbit,
+  .vision-pupil,
+  .vision-eye-scan {
+    animation: none;
+  }
+  .vision-eye-outline {
+    stroke-dashoffset: 0;
+  }
+  .vision-eye-scan {
+    display: none;
+  }
+}
+.about-vision-copy h2 {
+  max-width: 760px;
+  margin-bottom: 34px;
+  font-size: clamp(40px, 5vw, 70px);
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}
+.about-vision-copy p {
   max-width: 640px;
 }
 .signature {
@@ -820,9 +1054,25 @@ dialog::backdrop {
     display: none;
   }
   .studio-intro,
-  .editorial {
+  .editorial,
+  .about-vision {
     grid-template-columns: 1fr;
     gap: 35px;
+  }
+  .vision-marker {
+    padding-top: 0;
+  }
+  .vision-eye {
+    width: min(100%, 280px);
+    margin-top: 30px;
+  }
+  .philosophy-copy {
+    padding-top: 0;
+  }
+  .studio-image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
   }
   .section-pad {
     padding: 70px var(--gutter);
@@ -913,6 +1163,9 @@ dialog::backdrop {
   }
   .studio-bottom .text-link {
     margin-top: 25px;
+  }
+  .studio-image {
+    aspect-ratio: 3 / 4;
   }
   .project-grid {
     grid-template-columns: 1fr;
@@ -2294,6 +2547,55 @@ footer {
   }
 }
 
+/* Selected work uses a consistent editorial grid instead of the varied masonry layout. */
+.selected .project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  grid-auto-flow: row;
+  gap: 24px;
+}
+.selected .project-grid > .project-card,
+.selected .project-grid > .project-card:nth-child(n) {
+  grid-row: auto;
+}
+.selected .project-grid > .project-card:nth-child(n) .project-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+@media (max-width: 700px) {
+  .selected .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+/* The full portfolio follows the same consistent grid system. */
+.portfolio .project-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: auto;
+  grid-auto-flow: row;
+  gap: 24px;
+}
+.portfolio .project-grid > .project-card,
+.portfolio .project-grid > .project-card:nth-child(n) {
+  grid-row: auto;
+}
+.portfolio .project-grid > .project-card:nth-child(n) .project-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+@media (max-width: 1023px) {
+  .portfolio .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .portfolio .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
 /* Smaller hero typography while retaining the bottom alignment. */
 .hero h1 {
   font-size: clamp(38px, 4.6vw, 74px);
@@ -2479,6 +2781,37 @@ footer {
 .chapter-plan {
   animation: chapter-float 7s ease-in-out infinite;
 }
+.chapter-build {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  opacity: 0;
+  animation: chapter-build-line 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+.chapter-build-structure {
+  animation-delay: 0.35s;
+}
+.chapter-build-upper {
+  animation-delay: 0.7s;
+}
+.chapter-build-interior {
+  animation-delay: 1.05s;
+}
+.chapter-build-foundation {
+  animation-delay: 1.4s;
+}
+.chapter-drafting-mark {
+  opacity: 0;
+  animation: chapter-mark-in 8s ease-in-out 1.75s infinite;
+}
+.chapter-drafting-mark-late {
+  animation-delay: 2.1s;
+}
+.chapter-build-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: chapter-complete-pulse 8s ease-in-out 2.2s infinite;
+}
 @keyframes chapter-orbit {
   to {
     transform: rotate(360deg);
@@ -2491,6 +2824,77 @@ footer {
   }
   50% {
     transform: translateY(-10px);
+  }
+}
+@keyframes chapter-build-line {
+  0%,
+  8% {
+    stroke-dashoffset: 1200;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  38%,
+  82% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  94%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+@keyframes chapter-mark-in {
+  0%,
+  28% {
+    opacity: 0;
+  }
+  40%,
+  82% {
+    opacity: 1;
+  }
+  94%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes chapter-complete-pulse {
+  0%,
+  35% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.65);
+  }
+  52%,
+  82% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  94%,
+  100% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chapter-plan,
+  .chapter-orbit,
+  .chapter-build,
+  .chapter-drafting-mark,
+  .chapter-build-pulse {
+    animation: none;
+  }
+  .chapter-build,
+  .chapter-drafting-mark,
+  .chapter-build-pulse {
+    stroke-dashoffset: 0;
+    opacity: 1;
+    transform: none;
   }
 }
 @media (max-width: 800px) {

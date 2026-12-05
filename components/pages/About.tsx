@@ -1,20 +1,20 @@
-import StudioPortrait from '../StudioPortrait';
 import Image from 'next/image';
 import studioImage from '../../public/assets/about-image.png';
+import philosophyPortrait from '../../public/assets/studio-portrait.png';
 
 export default function About() {
   return (
     <main id="main">
       <section className="page-heading">
-        <span className="eyebrow reveal">{'The studio / Our philosophy'}</span>
+        <span className="eyebrow reveal">{'ROB Arch Studio / Kannur, Kerala'}</span>
         <h1 className="reveal">
-          {'A sense of place.'}
+          {'Art, nature,'}
           <br />
-          <em>{'A way of thinking.'}</em>
+          {'and everyday life.'}
         </h1>
         <p className="reveal">
           {
-            'Art + Architecture. A practice shaped by curiosity, context, and the belief that good design enriches daily life.'
+            'ROB Arch Studio is a unique architectural firm based in Kannur, Kerala, specializing in residential, commercial, and interior design. Our design approach focuses on creating an emotional connection between people and nature through architecture, transforming spaces into timeless works of art that inspire, connect, and enrich everyday living.'
           }
         </p>
       </section>
@@ -28,48 +28,126 @@ export default function About() {
       <section className="editorial section-pad">
         <div className="philosophy-profile reveal">
           <span className="eyebrow">{'Our philosophy'}</span>
-          <StudioPortrait />
+          <Image
+            className="philosophy-architecture"
+            src={philosophyPortrait}
+            sizes="(max-width: 800px) 100vw, 33vw"
+            loading="lazy"
+            alt="Robin Joseph, founder and principal designer of ROBARCH STUDIO"
+          />
         </div>
-        <div className="reveal">
+        <div className="philosophy-copy reveal">
           <h2>
-            {'Minimalism'}
+            {'Shaping spaces.'}
             <br />
-            {'with '}
-            <em>{'meaning.'}</em>
+            {'Connecting people.'}
           </h2>
           <p>
             {
-              'At R.O.B Architectural Studio, we believe that space is about the life that happens within it. Our practice brings together the warmth of traditional Kerala architecture and the clarity of contemporary design.'
+              'At ROB Architectural Studio, we see architecture as an art of shaping spaces, connecting people, and embracing nature.'
             }
           </p>
           <p>
             {
-              'We work with light, landscape, and honest materials to create spaces that respond to their surroundings. Each decision is guided by how a place will be experienced, lived in, and remembered.'
+              'We create distinctive designs inspired by people, places, and the way we live. Every project is a unique expression of creativity, context, and purpose.'
             }
           </p>
-          <div className="signature">
-            {'Robin Joseph'}
-            <span className="eyebrow">{'Principal Architect & Founder'}</span>
-          </div>
+          <p className="founder-summary">
+            <span>
+              {
+                'Founded by Robin Joseph, ROB STUDIO brings seven years of experience in architecture and interiors. His approach connects people and nature through thoughtful, functional, and sustainable design.'
+              }
+            </span>
+          </p>
         </div>
       </section>
-      <section className="project-cta section-pad">
-        <div>
-          <span className="eyebrow">{'Work with our studio'}</span>
-          <h2>
-            {"Let's shape "}
-            <em>{'your vision.'}</em>
-          </h2>
+      <section className="about-vision section-pad">
+        <div className="vision-marker reveal">
+          <span className="eyebrow">{'Our vision'}</span>
+          <div className="vision-eye" aria-hidden="true">
+            <svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="vision-iris" cx="0" cy="0" r="1">
+                  <stop offset="0" stopColor="#f3f2e9" />
+                  <stop offset=".45" stopColor="#a9b69c" />
+                  <stop offset="1" stopColor="#273229" />
+                </radialGradient>
+                <clipPath id="vision-eye-clip">
+                  <path d="M28 90C62 42 105 24 160 24s98 18 132 66c-34 48-77 66-132 66S62 138 28 90Z" />
+                </clipPath>
+              </defs>
+              <path
+                className="vision-eye-glow"
+                d="M28 90C62 42 105 24 160 24s98 18 132 66c-34 48-77 66-132 66S62 138 28 90Z"
+                fill="#dce4b4"
+              />
+              <g className="vision-eye-core">
+                <path
+                  className="vision-eye-outline"
+                  d="M28 90C62 42 105 24 160 24s98 18 132 66c-34 48-77 66-132 66S62 138 28 90Z"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                />
+                <g className="vision-iris">
+                  <circle cx="160" cy="90" r="48" stroke="currentColor" strokeOpacity=".28" />
+                  <circle
+                    cx="160"
+                    cy="90"
+                    r="38"
+                    fill="url(#vision-iris)"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                  />
+                  <circle
+                    className="vision-iris-orbit"
+                    cx="160"
+                    cy="90"
+                    r="31"
+                    stroke="#f3f2e9"
+                    strokeOpacity=".55"
+                    strokeDasharray="2 7"
+                  />
+                </g>
+                <g className="vision-pupil">
+                  <circle cx="160" cy="90" r="14" fill="#171916" />
+                  <circle cx="154" cy="84" r="4" fill="#fff" fillOpacity=".9" />
+                </g>
+                <rect
+                  className="vision-eye-scan"
+                  x="72"
+                  y="18"
+                  width="30"
+                  height="145"
+                  fill="#fff"
+                  fillOpacity=".16"
+                  clipPath="url(#vision-eye-clip)"
+                />
+              </g>
+              <path
+                d="M160 8V18M160 162V172M8 90H18M302 90H312"
+                stroke="currentColor"
+                strokeOpacity=".35"
+              />
+            </svg>
+          </div>
         </div>
-        <a
-          className="cta "
-          href="https://wa.me/918921533894"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {'Start a project'}
-          <span aria-hidden="true">{'↗'}</span>
-        </a>
+        <div className="about-vision-copy reveal">
+          <h2>
+            {'Beyond buildings.'}
+            <br />
+            {'Timeless spaces.'}
+          </h2>
+          <p>
+            {
+              'To create meaningful architecture that goes beyond buildings, blending art, nature, and human experiences into timeless spaces that inspire and enrich lives.'
+            }
+          </p>
+          <p>
+            {
+              'We don’t just design spaces. We create experiences that feel meaningful, timeless, and alive.'
+            }
+          </p>
+        </div>
       </section>
       <section className="process section-pad">
         <span className="eyebrow">{'Our approach'}</span>
@@ -97,6 +175,24 @@ export default function About() {
             <p>{'Bringing the vision together with care, from drawing to built form.'}</p>
           </article>
         </div>
+      </section>
+      <section className="project-cta section-pad">
+        <div>
+          <span className="eyebrow">{'Work with our studio'}</span>
+          <h2>
+            {"Let's shape "}
+            {'your vision.'}
+          </h2>
+        </div>
+        <a
+          className="cta "
+          href="https://wa.me/918921533894"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {'Start a project'}
+          <span aria-hidden="true">{'↗'}</span>
+        </a>
       </section>
     </main>
   );

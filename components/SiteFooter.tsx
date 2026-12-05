@@ -3,7 +3,7 @@ export default function SiteFooter() {
     <footer>
       <div className="footer-top">
         <a className="footer-name" href="/">
-          {'R.O.B'}
+          <img src="/logo-white.png" alt="R.O.B" />
           <span>{'ARCHITECTURAL STUDIO'}</span>
         </a>
         <div>
@@ -16,13 +16,31 @@ export default function SiteFooter() {
         </div>
         <div>
           <span className="eyebrow">{'New inquiries'}</span>
-          <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗'}</a>
+          <div className="footer-contact-links">
+            <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗'}</a>
+            <a href="https://wa.me/918921533894" target="_blank" rel="noopener noreferrer">
+              {'+91 89215 33894 ↗'}
+            </a>
+          </div>
         </div>
-      </div>
-      <div className="footer-wordmark" aria-hidden="true">
-        <span>{'R'}</span>
-        <span>{'O'}</span>
-        <span>{'B'}</span>
+        <div>
+          <span className="eyebrow">{'Follow us'}</span>
+          <nav className="footer-socials" aria-label="Social media">
+            <a
+              href="https://www.instagram.com/r.o.b_studio/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {'Instagram ↗'}
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+              {'Facebook ↗'}
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+              {'YouTube ↗'}
+            </a>
+          </nav>
+        </div>
       </div>
       <div className="footer-bottom">
         <span>{'© 2026 R.O.B Architectural Studio'}</span>

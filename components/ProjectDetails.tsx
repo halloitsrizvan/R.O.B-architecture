@@ -61,7 +61,7 @@ export default function ProjectDetails({ project }: { project: ProjectDetailsDat
               <aside className="project-lead-note reveal">
                 <span className="eyebrow">Project overview</span>
                 <h2>
-                  A closer <em>look.</em>
+                  A closer look.
                 </h2>
                 <p>{project.description}</p>
                 <dl>

@@ -22,18 +22,16 @@ export default function Index() {
         </div>
       </section>
       <section id="studio" className="studio-intro section-pad">
-        <span className="eyebrow reveal">{'01 / The studio'}</span>
         <div className="studio-statement reveal">
+          <span className="eyebrow">{'01 / About ROB Studio '}</span>
           <h2>
-            {'Architecture begins with a place.'}
-            <br />
-            {'And the people who '}
-            <em>{'call it home.'}</em>
+            <span>{'Architecture begins with a place.'}</span>
+            <span>{'And the people who call it home.'}</span>
           </h2>
           <div className="studio-bottom">
             <p>
               {
-                'We are R.O.B, an architectural studio in Kerala exploring the connection between built spaces and everyday life. Through considered proportions, honest materials, and a sensitivity to context, we create places with a quiet sense of belonging.'
+                'ROB Arch Studio is a unique architectural firm based in Kannur, Kerala, specializing in residential, commercial, and interior design. Our design approach focuses on creating an emotional connection between people and nature through architecture, transforming spaces into timeless works of art that inspire, connect, and enrich everyday living.'
               }
             </p>
             <a className="text-link" href="/about">
@@ -41,6 +39,13 @@ export default function Index() {
             </a>
           </div>
         </div>
+        <figure className="studio-image reveal">
+          <Image
+            src={philosophy}
+            sizes="(max-width: 800px) 100vw, 33vw"
+            alt="Kerala residence framed by tropical landscaping"
+          />
+        </figure>
       </section>
       <section className="selected section-pad">
         <div className="section-heading reveal">
@@ -57,7 +62,7 @@ export default function Index() {
           <h2>
             {'Every great space starts with'}
             <br />
-            <em>{'a little possibility.'}</em>
+            {'a little possibility.'}
           </h2>
           <a
             className="cta chapter-link"
@@ -89,36 +94,46 @@ export default function Index() {
               strokeLinejoin="round"
             >
               <path
+                className="chapter-build chapter-build-shell"
                 d="M150 390V190L300 105 450 190V390L300 478Z"
                 fill="#313d32"
                 strokeWidth="2"
               ></path>
               <path
+                className="chapter-build chapter-build-structure"
                 d="M150 290L300 378 450 290M300 378V478M300 105V205M150 190L300 278 450 190M300 278V378"
                 strokeOpacity=".45"
               ></path>
               <path
+                className="chapter-build chapter-build-upper"
                 d="M175 266V205L300 133 425 205V266L300 339Z"
                 fill="#dce4b4"
                 fillOpacity=".12"
                 strokeWidth="2"
               ></path>
               <path
+                className="chapter-build chapter-build-interior"
                 d="M175 205L300 278 425 205M300 278V339M237 169L361 242M237 242L361 169"
                 strokeOpacity=".65"
               ></path>
               <path
+                className="chapter-build chapter-build-foundation"
                 d="M150 390L300 302 450 390M215 352V428M385 352V428"
                 strokeDasharray="4 6"
                 strokeOpacity=".4"
               ></path>
               <path
+                className="chapter-drafting-mark"
                 d="M120 190V390M113 190H127M113 390H127M165 420L285 490M160 427L169 413M280 497L289 483"
                 strokeOpacity=".4"
               ></path>
-              <path d="M300 70V90M290 80H310M480 390H500M490 380V400" strokeOpacity=".6"></path>
+              <path
+                className="chapter-drafting-mark chapter-drafting-mark-late"
+                d="M300 70V90M290 80H310M480 390H500M490 380V400"
+                strokeOpacity=".6"
+              ></path>
             </g>
-            <circle cx="300" cy="278" r="7" fill="#dce4b4"></circle>
+            <circle className="chapter-build-pulse" cx="300" cy="278" r="7" fill="#dce4b4"></circle>
           </svg>
         </div>
       </section>
@@ -134,7 +149,7 @@ export default function Index() {
           <h2>
             {'Rooted in place.'}
             <br />
-            <em>{'Open to possibility.'}</em>
+            {'Open to possibility.'}
           </h2>
           <a className="text-link" href="/services">
             {'Our expertise ↗'}

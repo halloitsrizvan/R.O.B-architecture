@@ -161,6 +161,29 @@ export function initInteractions() {
     }
   });
   nav?.querySelectorAll('a').forEach((a) => on(a, 'click', closeMenu));
+  on(
+    window,
+    'wheel',
+    () => {
+      if (nav?.classList.contains('open')) closeMenu();
+    },
+    { passive: true },
+  );
+  on(
+    document,
+    'touchstart',
+    (event) => {
+      if (
+        nav?.classList.contains('open') &&
+        event.target instanceof Node &&
+        !nav.contains(event.target) &&
+        !toggle?.contains(event.target)
+      ) {
+        closeMenu();
+      }
+    },
+    { passive: true },
+  );
   on(document, 'click', (event) => {
     if (event.target instanceof Node && header && !header.contains(event.target)) closeMenu();
   });

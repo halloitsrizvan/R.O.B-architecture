@@ -8,7 +8,7 @@ export default async function Projects() {
         <h1 className="reveal">
           {'Considered spaces.'}
           <br />
-          <em>{'Distinct perspectives.'}</em>
+          {'Distinct perspectives.'}
         </h1>
         <p className="reveal">
           {

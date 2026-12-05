@@ -15,7 +15,7 @@ export default function AdminLogin({ configured }: { configured: boolean }) {
         <span>
           Considered spaces.
           <br />
-          <em>Thoughtfully managed.</em>
+          Thoughtfully managed.
         </span>
         <div className="admin-plan-mark" aria-hidden="true" />
       </div>
