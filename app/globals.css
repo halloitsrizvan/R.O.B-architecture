@@ -175,6 +175,34 @@ p {
   inset: 0;
   background: linear-gradient(0deg, #0c1514b8, transparent 80%);
 }
+.hero-pagination {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transform: translateX(-50%);
+}
+.hero-pagination span {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.2);
+  transition:
+    width 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.4s ease;
+}
+.hero-pagination span.is-active {
+  width: 14px;
+  height: 14px;
+  background: #fff;
+}
 .hero-content {
   position: absolute;
   inset: auto var(--gutter) 46px;

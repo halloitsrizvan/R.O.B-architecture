@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react';
 import type { PageSlug } from '../data/pages';
 
 const navigation = [
@@ -44,14 +43,6 @@ export default function SiteHeader({ slug }: { slug: PageSlug }) {
           </a>
         ))}
       </nav>
-      <a
-        className="cta header-cta"
-        href="https://wa.me/918921533894"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Start a project <ArrowUpRight size={19} strokeWidth={1.3} aria-hidden="true" />
-      </a>
     </header>
   );
 }

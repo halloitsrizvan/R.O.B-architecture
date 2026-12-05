@@ -30,6 +30,7 @@ export function initInteractions() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const intro = document.querySelector<HTMLElement>('.intro');
   const firstHero = document.querySelector<HTMLImageElement>('.hero-image');
+  const heroDots = Array.from(document.querySelectorAll<HTMLElement>('.hero-pagination span'));
   let heroStarted = false;
   function startHeroSlideshow() {
     if (!firstHero || heroStarted) return;
@@ -91,6 +92,7 @@ export function initInteractions() {
       outgoing.setAttribute('aria-hidden', 'true');
       slides[next].removeAttribute('aria-hidden');
       slides[next].classList.add('is-active');
+      heroDots.forEach((dot, index) => dot.classList.toggle('is-active', index === next));
       setTimeout(() => outgoing.classList.remove('is-leaving'), 650);
       current = next;
       prepareNextSlide();
@@ -140,13 +142,17 @@ export function initInteractions() {
     if (!nav || !toggle) return;
     nav.classList.remove('open');
     header?.classList.remove('is-menu-open');
+    document.body.classList.remove('navigation-open');
     toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open navigation');
   }
   on(toggle, 'click', () => {
     if (!nav || !toggle) return;
     const open = nav.classList.toggle('open');
     header?.classList.toggle('is-menu-open', open);
+    document.body.classList.toggle('navigation-open', open);
     toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
   });
   on(document, 'keydown', (e) => {
     if (e.key === 'Escape' && nav?.classList.contains('open')) {
@@ -155,9 +161,6 @@ export function initInteractions() {
     }
   });
   nav?.querySelectorAll('a').forEach((a) => on(a, 'click', closeMenu));
-  on(window, 'resize', () => {
-    if (matchMedia('(min-width: 961px)').matches) closeMenu();
-  });
   on(document, 'click', (event) => {
     if (event.target instanceof Node && header && !header.contains(event.target)) closeMenu();
   });
@@ -242,6 +245,7 @@ export function initInteractions() {
       if (index) image.remove();
       else image.className = 'hero-image';
     });
+    heroDots.forEach((dot, index) => dot.classList.toggle('is-active', index === 0));
     document.querySelectorAll<HTMLElement>('[inert]').forEach((el) => {
       el.inert = false;
     });

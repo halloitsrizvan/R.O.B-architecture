@@ -15,24 +15,10 @@ export default function Index() {
           fetchPriority="high"
         />
         <div className="hero-shade"></div>
-        <div className="hero-content">
-          <span className="eyebrow">{'R.O.B Architectural Studio / Kerala'}</span>
-          <h1>
-            {'Spaces for living.'}
-            <br />
-            <em>{'Designed to last.'}</em>
-          </h1>
-          <div className="hero-bottom">
-            <a
-              className="cta cta-light hero-cta"
-              href="https://wa.me/918921533894"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {'Start a project '}
-              <span aria-hidden="true">{'↗'}</span>
-            </a>
-          </div>
+        <div className="hero-pagination" aria-hidden="true">
+          {heroImages.map((_, index) => (
+            <span key={index} className={index === 0 ? 'is-active' : undefined} />
+          ))}
         </div>
       </section>
       <section id="studio" className="studio-intro section-pad">
