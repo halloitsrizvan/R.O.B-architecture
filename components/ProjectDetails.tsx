@@ -102,7 +102,7 @@ export default function ProjectDetails({ project }: { project: ProjectDetailsDat
               <aside className="project-lead-note reveal">
                 <div className="project-overview-heading">
                   <span className="eyebrow">Project overview</span>
-                  <h2>A closer look.</h2>
+                 
                 </div>
                 <div className="project-overview-copy">
                   {overview.paragraphs.map((paragraph) => (

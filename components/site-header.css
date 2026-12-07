@@ -546,7 +546,7 @@ body.navigation-open {
   border-radius: 0;
   color: inherit;
   background: transparent;
-  font-family: 'Manrope', sans-serif;
+  font-family: var(--font-primary);
   font-size: 15px;
   font-weight: 400;
   line-height: 1.4;

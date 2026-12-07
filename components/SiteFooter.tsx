@@ -9,7 +9,7 @@ export default function SiteFooter() {
         <div>
           <span className="eyebrow">{'Visit the studio'}</span>
           <p>
-            {'Peravoor, Kannur, Kerala'}
+            {'Kannur, Kerala'}
             <br />
             {'India, 670673'}
           </p>

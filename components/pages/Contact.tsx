@@ -3,13 +3,8 @@ export default function Contact() {
   return (
     <main id="main">
       <section className="page-heading">
-        <span className="eyebrow reveal">{'Contact / Start a conversation'}</span>
-        <h1 className="reveal">
-          {'Good spaces start'}
-          <br />
-          {'with '}
-          {'a conversation.'}
-        </h1>
+        <span className="eyebrow reveal">{'Start a Conversation'}</span>
+        <h1 className="reveal">{'Contact R.O.B Architectural Studio'}</h1>
       </section>
       <section className="contact-grid section-pad">
         <div className="contact-info reveal">

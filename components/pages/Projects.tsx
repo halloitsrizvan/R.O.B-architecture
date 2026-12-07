@@ -4,12 +4,8 @@ export default async function Projects() {
   return (
     <main id="main">
       <section className="page-heading">
-        <span className="eyebrow reveal">{'Selected work / Portfolio'}</span>
-        <h1 className="reveal">
-          {'Considered spaces.'}
-          <br />
-          {'Distinct perspectives.'}
-        </h1>
+        <span className="eyebrow reveal">{'Selected Work'}</span>
+        <h1 className="reveal">{'Architecture and Interior Design Projects'}</h1>
         <p className="reveal">
           {
             'An exploration of architecture, interiors, and landscape. Each project begins with its own context and a new conversation.'
