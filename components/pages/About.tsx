@@ -14,13 +14,13 @@ export default function About() {
           }
         </p>
       </section>
-      <Image
+      {/* <Image
         className="wide-image reveal"
         src={studioImage}
         sizes="100vw"
         loading="lazy"
         alt="A considered balance of built form and nature"
-      />
+      /> */}
       <section className="editorial section-pad">
         <div className="philosophy-profile reveal">
           <Image

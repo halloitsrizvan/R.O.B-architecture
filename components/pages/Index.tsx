@@ -24,7 +24,7 @@ export default function Index() {
       <section id="studio" className="studio-intro section-pad">
         <div className="studio-statement reveal">
           <span className="eyebrow">{'About R.O.B Studio'}</span>
-          <h1>{'Architects Designer in Kannur'}</h1>
+          {/* <h1>{'Architects Designer in Kannur'}</h1> */}
           <div className="studio-bottom">
             <p>
               {

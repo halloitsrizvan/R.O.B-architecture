@@ -12,12 +12,16 @@ export default function Contact() {
           <p>
             {'R.O.B Architectural Studio'}
             <br />
-            {'Peravoor, Kannur, Kerala'}
+            {'Kannur, Kerala'}
             <br />
             {'India, 670673'}
           </p>
           <span className="eyebrow">{'Write to us'}</span>
           <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗︎'}</a>
+          <br />
+          <a href="https://wa.me/918921533894" target="_blank" rel="noopener noreferrer">
+            {'+91 89215 33894 ↗︎'}
+          </a>
           <p className="contact-note">{'Architecture · Interiors · Landscape'}</p>
         </div>
         <ContactForm />

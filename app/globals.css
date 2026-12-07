@@ -540,7 +540,7 @@ footer {
 }
 .page-heading h1 {
   font-family: var(--font-primary);
-  font-size: clamp(44px, 6vw, 90px);
+  font-size: clamp(36px, 5vw, 72px);
   letter-spacing: -0.06em;
   margin: 36px 0;
 }
@@ -638,7 +638,7 @@ footer {
   opacity: 1;
 }
 .editorial h2 {
-  font-size: clamp(40px, 5vw, 70px);
+  font-size: clamp(28px, 3.8vw, 52px);
   letter-spacing: -0.04em;
 }
 .editorial p {
@@ -1173,7 +1173,7 @@ dialog::backdrop {
     display: none;
   }
   .page-heading h1 {
-    font-size: 48px;
+    font-size: 36px;
   }
   .page-heading > p {
     margin-left: 0;
@@ -2477,7 +2477,7 @@ footer {
   margin-bottom: 8px;
 }
 .project-grid .project-title {
-  font-size: clamp(22px, 2.5vw, 34px);
+  font-size: clamp(16px, 1.5vw, 22px);
   line-height: 1.15;
 }
 .project-grid .project-caption-arrow {
