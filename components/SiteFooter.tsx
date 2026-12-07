@@ -17,9 +17,9 @@ export default function SiteFooter() {
         <div>
           <span className="eyebrow">{'New inquiries'}</span>
           <div className="footer-contact-links">
-            <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗'}</a>
+            <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗︎'}</a>
             <a href="https://wa.me/918921533894" target="_blank" rel="noopener noreferrer">
-              {'+91 89215 33894 ↗'}
+              {'+91 89215 33894 ↗︎'}
             </a>
           </div>
         </div>
@@ -31,13 +31,13 @@ export default function SiteFooter() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              {'Instagram ↗'}
+              {'Instagram ↗︎'}
             </a>
             <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
-              {'Facebook ↗'}
+              {'Facebook ↗︎'}
             </a>
             <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
-              {'YouTube ↗'}
+              {'YouTube ↗︎'}
             </a>
           </nav>
         </div>
@@ -45,7 +45,7 @@ export default function SiteFooter() {
       <div className="footer-bottom">
         <span>{'© 2026 R.O.B Architectural Studio'}</span>
         <span>{'Art + Architecture · Interior + Landscape'}</span>
-        <a href="#top">{'Back to top ↑'}</a>
+        <a href="#top">{'Back to top ↑︎'}</a>
       </div>
     </footer>
   );

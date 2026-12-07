@@ -102,7 +102,6 @@ export default function ProjectDetails({ project }: { project: ProjectDetailsDat
               <aside className="project-lead-note reveal">
                 <div className="project-overview-heading">
                   <span className="eyebrow">Project overview</span>
-                 
                 </div>
                 <div className="project-overview-copy">
                   {overview.paragraphs.map((paragraph) => (
@@ -128,7 +127,7 @@ export default function ProjectDetails({ project }: { project: ProjectDetailsDat
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Discuss a similar project <span aria-hidden="true">&#8599;</span>
+                  Discuss a similar project <span aria-hidden="true">&#8599;&#xfe0e;</span>
                 </a>
               </aside>
             )}

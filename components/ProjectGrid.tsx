@@ -35,7 +35,7 @@ export default async function ProjectGrid({ featured = false }: { featured?: boo
                 <span className="project-title">{project.title}</span>
               </span>
               <span className="project-caption-arrow" aria-hidden="true">
-                &#8599;
+                &#8599;&#xfe0e;
               </span>
             </span>
           </a>

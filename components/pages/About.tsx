@@ -148,7 +148,7 @@ export default function About() {
           rel="noopener noreferrer"
         >
           {'Start a project'}
-          <span aria-hidden="true">{'↗'}</span>
+          <span aria-hidden="true">{'↗︎'}</span>
         </a>
       </section> */}
     </main>

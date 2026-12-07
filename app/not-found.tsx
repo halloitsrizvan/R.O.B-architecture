@@ -4,7 +4,7 @@ export default function NotFound() {
       <span className="eyebrow">404 / Page not found</span>
       <h1>Let’s find your way back.</h1>
       <a className="text-link" href="/">
-        Return home ↗
+        Return home ↗︎
       </a>
     </main>
   );

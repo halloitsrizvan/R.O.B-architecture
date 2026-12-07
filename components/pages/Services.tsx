@@ -42,7 +42,7 @@ export default function Services() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          {'Discuss your project ↗'}
+          {'Discuss your project ↗︎'}
         </a>
       </div>
     </main>

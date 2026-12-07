@@ -12,7 +12,7 @@ export default function Inquiry() {
         <br />
         {'for '}
         {'something meaningful.'}
-        <span className="inquiry-arrow">{'↗'}</span>
+        <span className="inquiry-arrow">{'↗︎'}</span>
       </a>
       <a
         className="cta "
@@ -21,7 +21,7 @@ export default function Inquiry() {
         rel="noopener noreferrer"
       >
         {'Start a project'}
-        <span aria-hidden="true">{'↗'}</span>
+        <span aria-hidden="true">{'↗︎'}</span>
       </a>
     </section>
   );

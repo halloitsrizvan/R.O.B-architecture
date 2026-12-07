@@ -2575,6 +2575,22 @@ footer {
   height: auto;
   aspect-ratio: 1 / 1;
 }
+.portfolio .project-title,
+.portfolio .project-caption small {
+  display: block;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+.portfolio .project-card:hover .project-title,
+.portfolio .project-card:hover .project-caption small,
+.portfolio .project-card:focus-visible .project-title,
+.portfolio .project-card:focus-visible .project-caption small {
+  opacity: 1;
+  transform: translateY(0);
+}
 @media (max-width: 1023px) {
   .portfolio .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

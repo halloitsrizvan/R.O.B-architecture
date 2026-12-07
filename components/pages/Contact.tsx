@@ -17,7 +17,7 @@ export default function Contact() {
             {'India, 670673'}
           </p>
           <span className="eyebrow">{'Write to us'}</span>
-          <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗'}</a>
+          <a href="mailto:robarchstudio@gmail.com">{'robarchstudio@gmail.com ↗︎'}</a>
           <p className="contact-note">{'Architecture · Interiors · Landscape'}</p>
         </div>
         <ContactForm />

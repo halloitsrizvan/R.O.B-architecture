@@ -107,7 +107,7 @@ export default function ContactForm() {
       </p>
       <button className="submit-button" type="submit" disabled={pending} suppressHydrationWarning>
         {pending ? 'Saving inquiry…' : 'Continue to WhatsApp'}{' '}
-        <span aria-hidden="true">&#8599;</span>
+        <span aria-hidden="true">&#8599;&#xfe0e;</span>
       </button>
       <p id="form-status" role="status">
         {status}

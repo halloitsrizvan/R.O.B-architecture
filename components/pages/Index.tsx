@@ -32,7 +32,7 @@ export default function Index() {
               }
             </p>
             <a className="text-link" href="/about">
-              {'Discover our studio ↗'}
+              {'Discover our studio ↗︎'}
             </a>
           </div>
         </div>
@@ -41,7 +41,7 @@ export default function Index() {
         <div className="section-heading reveal">
           <span className="eyebrow">{'02 / Selected work'}</span>
           <a className="text-link" href="/projects">
-            {'All projects ↗'}
+            {'All projects ↗︎'}
           </a>
         </div>
         <ProjectGrid featured />
@@ -63,7 +63,7 @@ export default function Index() {
               rel="noopener noreferrer"
             >
               {'Start your story '}
-              <span aria-hidden="true">{'↗'}</span>
+              <span aria-hidden="true">{'↗︎'}</span>
             </a>
           </div>
           <div className="chapter-art reveal" aria-hidden="true">
@@ -158,7 +158,7 @@ export default function Index() {
               {'Open to possibility.'}
             </h2>
             <a className="text-link" href="/services">
-              {'Our expertise ↗'}
+              {'Our expertise ↗︎'}
             </a>
           </div>
         </section>
